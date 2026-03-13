@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.weatherapp-merged_res-53:/xml_backup_rules.xml.flat",
+        "source": "com.example.weatherapp-main-55:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-merged_res-53:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.weatherapp-main-55:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-merged_res-53:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.weatherapp-main-55:/drawable/ic_launcher.xml"
+    }
+]

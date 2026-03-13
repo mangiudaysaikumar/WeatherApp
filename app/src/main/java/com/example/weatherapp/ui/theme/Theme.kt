@@ -15,14 +15,22 @@ private val DarkColorScheme = darkColorScheme(
     primary = PrimaryColor,
     secondary = PrimaryLightColor,
     tertiary = PrimaryDarkColor,
-    background = BackgroundColor,
-    surface = CardColor
+    background = DarkGradientEnd,
+    surface = DarkGradientStart,
+    onSurface = DarkTextPrimary,
+    onSurfaceVariant = DarkTextSecondary,
+    surfaceVariant = DarkCardOverlay
 )
 
 private val LightColorScheme = lightColorScheme(
     primary = PrimaryColor,
     secondary = PrimaryLightColor,
-    tertiary = PrimaryDarkColor
+    tertiary = PrimaryDarkColor,
+    background = LightGradientEnd,
+    surface = LightGradientStart,
+    onSurface = LightTextPrimary,
+    onSurfaceVariant = LightTextSecondary,
+    surfaceVariant = LightCardOverlay
 
     /* Other default colors to override
     background = Color(0xFFFFFBFE),
@@ -30,8 +38,6 @@ private val LightColorScheme = lightColorScheme(
     onPrimary = Color.White,
     onSecondary = Color.White,
     onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
     */
 )
 

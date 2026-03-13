@@ -11,9 +11,8 @@ sealed class Result<out T> {
 
 class WeatherRepository {
 
-    suspend fun getWeather(lat: Double = 37.7749, lon: Double = -122.4194): Result<WeatherResponse> {
+    suspend fun getWeather(lat: Double, lon: Double): Result<WeatherResponse> {
         return try {
-            // Default to San Francisco
             val response = RetrofitClient.api.getCurrentWeather(lat = lat, lon = lon)
             Result.Success(response)
         } catch (e: Exception) {
